@@ -1,53 +1,64 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm kasikoel</h1>
-
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
-
-## 📌 About Me
-- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
-
-## 📊 GitHub Stats & Trophies
 <p align="center">
-  <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=kasikoel"><img src="https://www.gitskins.com/api/section/stats?username=kasikoel&theme=github-dark&mode=dark" alt="kasikoel's GitHub Stats" width="49%" /></a> -->
-  <img src="https://streak-stats.demolab.com/?user=kasikoel&theme=nightowl&hide_border=true&cache_seconds=86400" alt="kasikoel's GitHub Streak"  />
+  <a href="https://kasikoel.github.io/"><img src="assets/neural-banner.svg" alt="Eliada Mwamba • Data, Artificial Intelligence, Engineering, and Research" width="100%"></a>
 </p>
 
-<!-- <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=kasikoel&theme=github-dark&mode=dark" alt="Top Languages" />
-</p> -->
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=kasikoel&theme=github-dark&mode=dark" alt="kasikoel's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=kasikoel&theme=github-dark&mode=dark" alt="kasikoel's Activity Graph" />
-</p>
+# Eliada Mwamba
 
-## 🛠️ Languages & Tools
+I build data platforms and applied AI systems. My recent work includes a retail data warehouse with reconciled Power BI measures, a utility-bill validation pipeline, and a computer vision prototype that scores the reliability of detections.
 
-> ## Programming Languages
-<p align="center">  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> </p>
+**[Explore my portfolio →](https://kasikoel.github.io/)** &nbsp;·&nbsp; **[Connect on LinkedIn](https://www.linkedin.com/in/eliada-kasiko-11a703297)**
 
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
+## About me
 
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
+I’m passionate about data. I turn raw data into insights people can act on and build software that keeps it reliable and secure. My work brings together analytics engineering, data engineering, software development, and cybersecurity.
 
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
+## Education
 
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
+- **Nova Southeastern University** · M.S. in Data Analytics and Artificial Intelligence, expected May 2027. Graduate GPA 4.00/4.00.
+- **University of Central Arkansas** · B.S. in Computer Science and B.S. in Cybersecurity, with a concentration in Cyberphysical Security. Degrees earned in December 2025.
 
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> </p>
+## Technical expertise
 
-## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20kasikoel" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
+<table>
+  <thead><tr><th>Domain</th><th>Project and coursework experience</th></tr></thead>
+  <tbody>
+    <tr><td>Programming languages</td><td><img src="assets/python.svg" width="18" height="18" alt=""> Python · <img src="assets/typescript.svg" width="18" height="18" alt=""> TypeScript · JavaScript · SQL · Java · C++ · Bash</td></tr>
+    <tr><td>Data engineering</td><td><img src="assets/dbt.svg" width="18" height="18" alt=""> dbt Core · ETL · dimensional modeling · Type 2 customer history</td></tr>
+    <tr><td>Analytics and business intelligence</td><td>Power BI · DAX · Excel · pandas · data reconciliation · semantic models</td></tr>
+    <tr><td>AI and machine learning</td><td><img src="assets/scikitlearn.svg" width="18" height="18" alt=""> scikit-learn · YOLOv8 · forecasting and anomaly detection experiments</td></tr>
+    <tr><td>Databases</td><td><img src="assets/postgresql.svg" width="18" height="18" alt=""> PostgreSQL · PostGIS · SQLite · Oracle SQL coursework</td></tr>
+    <tr><td>Frontend development</td><td><img src="assets/react.svg" width="18" height="18" alt=""> React · Next.js · Streamlit</td></tr>
+    <tr><td>Backend development</td><td><img src="assets/fastapi.svg" width="18" height="18" alt=""> FastAPI · Flask · Node.js · Express</td></tr>
+    <tr><td>Cloud computing</td><td><img src="assets/supabase.svg" width="18" height="18" alt=""> Supabase · hosted PostgreSQL coursework</td></tr>
+    <tr><td>DevOps</td><td><img src="assets/docker.svg" width="18" height="18" alt=""> Docker Compose configuration · GitHub Actions CI configuration</td></tr>
+    <tr><td>Cybersecurity</td><td>Cyberphysical security coursework · access controls · patch follow-up · least-privilege analytics</td></tr>
+    <tr><td>Development tools</td><td><img src="assets/git.svg" width="18" height="18" alt=""> Git · GitHub · pytest</td></tr>
+  </tbody>
+</table>
 
-<div align="center">
-  <!---->
-</div>
+## Featured projects
 
-<p align="center"><sub>kasikoel</sub></p>
+| Project | What I built |
+| --- | --- |
+| **NorthStar Retail Intelligence** | A locally tested PostgreSQL, dbt, and Power BI platform for historical retail analysis. It reconciled 119,352 sales lines and preserved effective-dated customer history. Forecasting and return-risk scoring are experiments. |
+| **SimplifiedWaste** | I co-founded a waste collection platform for households, collectors, and administrators. Local prototype materials cover scheduling, map and GPS workflows, QR-coded bins, and language settings. |
+| [**Utility Bill Verification**](https://github.com/kasikoel/Data-Analyser) | Deterministic PDF-to-Excel reconciliation with provider-specific parsing and Excel exports for Power BI. |
+| [**Self-Aware Camera**](https://github.com/kasikoel/Self-Aware-Camera) | An applied AI prototype that combines object detections with available device signals and returns a detection trust score. |
 
-<p align="center"><sub>kasikoel · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=kasikoel">GitSkins</a></sub></p>
+**[See project case studies](https://kasikoel.github.io/#projects)**
+
+## Research interests
+
+Data quality, anomaly detection, machine learning, artificial intelligence, business intelligence, information systems, knowledge management, and intelligent decision support. My unpublished graduate manuscript compares deterministic and unsupervised methods for detecting anomalies in synthetic BI transactions.
+
+## GitHub statistics and contributions
+
+[![GitHub profile contribution calendar, current and longest streaks, and owned public repositories](assets/github-activity.svg)](https://github.com/kasikoel#contribution-activity)
+
+Counts reflect the public profile calendar over the displayed period. The card is a saved snapshot. [View current activity on GitHub](https://github.com/kasikoel).
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/eliada-kasiko-11a703297) · [GitHub](https://github.com/kasikoel) · [Portfolio and CV](https://kasikoel.github.io/#contact)
+
+<sub>Adapted from the <a href="https://www.gitskins.com/templates/community-data-science-5h56">Data Science template</a> by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> on <a href="https://www.gitskins.com/">GitSkins</a>.</sub>
