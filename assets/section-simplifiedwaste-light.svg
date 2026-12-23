@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="236" viewBox="0 0 880 236" role="img" aria-labelledby="t d" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="t">Coordinate waste collection — SimplifiedWaste</title>
+  <desc id="d">Co-founded waste collection platform prototype covering household, collector, and administrator workflows, GPS maps, QR-coded bins, and language settings.</desc>
+  <rect x="0.5" y="0.5" width="879" height="235" rx="4" fill="#FFFFFF" stroke="#D9D9D9"/>
+    <rect x="40" y="28" width="400" height="180" rx="4" fill="#F6F6F6" stroke="#D9D9D9"/>
+    <text x="64" y="54" fill="#555555" font-size="12" font-weight="600">Prototype · SimplifiedWaste</text>
+    <rect x="64" y="66" width="352" height="58" rx="4" fill="#FFFFFF" stroke="#D9D9D9"/>
+    <g transform="translate(78 82) scale(0.24)">
+    <rect width="100" height="100" rx="12" fill="#F6F6F6"/>
+    <g fill="#5AC1C2">
+      <rect x="10" y="10" width="16" height="32"/>
+      <rect x="74" y="10" width="16" height="32"/>
+      <rect x="10" y="42" width="80" height="16"/>
+      <rect x="10" y="74" width="16" height="16"/>
+      <rect x="74" y="74" width="16" height="16"/>
+    </g>
+  </g>
+    <text x="114" y="88" fill="#202020" font-size="13" font-weight="600">Collection workflows</text>
+    <text x="114" y="108" fill="#555555" font-size="12">Scheduling, map, and GPS workflows.</text>
+    <rect x="64" y="134" width="352" height="58" rx="4" fill="#FFFFFF" stroke="#D9D9D9"/>
+    <g transform="translate(78 150) scale(0.24)">
+    <rect width="100" height="100" rx="12" fill="#F6F6F6"/>
+    <g fill="#5AC1C2">
+      <rect x="10" y="10" width="16" height="32"/>
+      <rect x="74" y="10" width="16" height="32"/>
+      <rect x="10" y="42" width="80" height="16"/>
+      <rect x="10" y="74" width="16" height="16"/>
+      <rect x="74" y="74" width="16" height="16"/>
+    </g>
+  </g>
+    <text x="114" y="156" fill="#202020" font-size="13" font-weight="600">Bin identification and language</text>
+    <text x="114" y="176" fill="#555555" font-size="12">QR-coded bins and language settings.</text>
+    <text x="484" y="96" fill="#202020" font-size="28" font-weight="700" letter-spacing="-0.6">Coordinate waste</text>
+    <text x="484" y="130" fill="#202020" font-size="28" font-weight="700" letter-spacing="-0.6">collection</text>
+    <text x="484" y="164" fill="#555555" font-size="14">I co-founded SimplifiedWaste, a waste collection</text>
+    <text x="484" y="185" fill="#555555" font-size="14">platform for households, collectors, and admins.</text>
+</svg>

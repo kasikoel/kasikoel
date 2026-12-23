@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="570" viewBox="0 0 880 570" role="img" aria-labelledby="t d" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="t">Technical expertise</title>
+  <desc id="d">Eleven domains of project and coursework experience from data modeling to secure software.</desc>
+  <rect x="0.5" y="0.5" width="879" height="569" rx="4" fill="#1C1C1C" stroke="#484848"/>
+    <text x="440" y="54" text-anchor="middle" fill="#F5F5F5" font-size="32" font-weight="700" letter-spacing="-0.8">Technical expertise</text>
+    <text x="440" y="80" text-anchor="middle" fill="#C8C8C8" font-size="14">Tools and methods from projects and coursework, from data modeling to secure software.</text>
+    <rect x="36" y="96" width="808" height="450" rx="4" fill="#262626" stroke="#484848"/>
+    <text x="52" y="118" fill="#F5F5F5" font-size="12" font-weight="600">kasikoel / Technical expertise</text>
+    <text x="828" y="118" text-anchor="end" fill="#C8C8C8" font-size="11">Skills by domain · Tools · Coursework</text>
+    <line x1="36" y1="128" x2="844" y2="128" stroke="#484848"/>
+      <text x="52" y="152" fill="#F5F5F5" font-size="13" font-weight="600">Programming languages</text>
+      <text x="244" y="152" fill="#C8C8C8" font-size="13">Python · TypeScript · JavaScript · SQL · Java · C++ · Bash</text>
+    <line x1="36" y1="166" x2="844" y2="166" stroke="#484848"/>
+      <text x="52" y="190" fill="#F5F5F5" font-size="13" font-weight="600">Data engineering</text>
+      <text x="244" y="190" fill="#C8C8C8" font-size="13">dbt Core · ETL · dimensional modeling · Type 2 customer history</text>
+    <line x1="36" y1="204" x2="844" y2="204" stroke="#484848"/>
+      <text x="52" y="228" fill="#F5F5F5" font-size="13" font-weight="600">Analytics &amp; BI</text>
+      <text x="244" y="228" fill="#C8C8C8" font-size="13">Power BI · DAX · Excel · pandas · data reconciliation · semantic models</text>
+    <line x1="36" y1="242" x2="844" y2="242" stroke="#484848"/>
+      <text x="52" y="266" fill="#F5F5F5" font-size="13" font-weight="600">AI and machine learning</text>
+      <text x="244" y="266" fill="#C8C8C8" font-size="13">scikit-learn · YOLOv8 · forecasting and anomaly detection experiments</text>
+    <line x1="36" y1="280" x2="844" y2="280" stroke="#484848"/>
+      <text x="52" y="304" fill="#F5F5F5" font-size="13" font-weight="600">Databases</text>
+      <text x="244" y="304" fill="#C8C8C8" font-size="13">PostgreSQL · PostGIS · SQLite · Oracle SQL coursework</text>
+    <line x1="36" y1="318" x2="844" y2="318" stroke="#484848"/>
+      <text x="52" y="342" fill="#F5F5F5" font-size="13" font-weight="600">Frontend development</text>
+      <text x="244" y="342" fill="#C8C8C8" font-size="13">React · Next.js · Streamlit</text>
+    <line x1="36" y1="356" x2="844" y2="356" stroke="#484848"/>
+      <text x="52" y="380" fill="#F5F5F5" font-size="13" font-weight="600">Backend development</text>
+      <text x="244" y="380" fill="#C8C8C8" font-size="13">FastAPI · Flask · Node.js · Express</text>
+    <line x1="36" y1="394" x2="844" y2="394" stroke="#484848"/>
+      <text x="52" y="418" fill="#F5F5F5" font-size="13" font-weight="600">Cloud computing</text>
+      <text x="244" y="418" fill="#C8C8C8" font-size="13">Supabase · hosted PostgreSQL coursework</text>
+    <line x1="36" y1="432" x2="844" y2="432" stroke="#484848"/>
+      <text x="52" y="456" fill="#F5F5F5" font-size="13" font-weight="600">DevOps</text>
+      <text x="244" y="456" fill="#C8C8C8" font-size="13">Docker Compose configuration · GitHub Actions CI configuration</text>
+    <line x1="36" y1="470" x2="844" y2="470" stroke="#484848"/>
+      <text x="52" y="494" fill="#F5F5F5" font-size="13" font-weight="600">Cybersecurity</text>
+      <text x="244" y="494" fill="#C8C8C8" font-size="13">Cyberphysical security · access controls · patch follow-up · least-privilege analytics</text>
+    <line x1="36" y1="508" x2="844" y2="508" stroke="#484848"/>
+      <text x="52" y="532" fill="#F5F5F5" font-size="13" font-weight="600">Development tools</text>
+      <text x="244" y="532" fill="#C8C8C8" font-size="13">Git · GitHub · pytest</text>
+</svg>

@@ -1,64 +1,203 @@
 <p align="center">
-  <a href="https://kasikoel.github.io/"><img src="assets/neural-banner.svg" alt="Eliada Mwamba • Data, Artificial Intelligence, Engineering, and Research" width="100%"></a>
+  <a href="https://kasikoel.github.io/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/hero-banner-dark.svg">
+      <img src="assets/hero-banner-light.svg" alt="Eliada Mwamba — Data and applied AI. I build data platforms and applied AI systems." width="100%">
+    </picture>
+  </a>
 </p>
 
-# Eliada Mwamba
+<p align="center">
+  <a href="https://kasikoel.github.io/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg">
+      <img src="assets/btn-portfolio-light.svg" alt="Explore my portfolio" height="40">
+    </picture>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/kasikoel?tab=repositories">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/btn-github-dark.svg">
+      <img src="assets/btn-github-light.svg" alt="View GitHub repositories" height="40">
+    </picture>
+  </a>
+</p>
 
-I build data platforms and applied AI systems. My recent work includes a retail data warehouse with reconciled Power BI measures, a utility-bill validation pipeline, and a computer vision prototype that scores the reliability of detections.
+<br>
 
-**[Explore my portfolio →](https://kasikoel.github.io/)** &nbsp;·&nbsp; **[Connect on LinkedIn](https://www.linkedin.com/in/eliada-kasiko-11a703297)**
+<h2 align="center">Featured projects and case studies</h2>
+<p align="center">Explore my work in data engineering, applied AI, and software development.</p>
 
-## About me
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/featured-projects-dark.svg">
+    <img src="assets/featured-projects-light.svg" alt="Grouped table of 11 workstreams across Data platforms (NorthStar Retail Intelligence, historical customer records, Power BI measures, Utility Bill Verification, PDF parsing), Applied AI (Self-Aware Camera, detection reliability scoring, forecasting experiments), and Software development (SimplifiedWaste, scheduling and map workflows, QR bins and language settings)." width="100%">
+  </picture>
+</p>
 
-I’m passionate about data. I turn raw data into insights people can act on and build software that keeps it reliable and secure. My work brings together analytics engineering, data engineering, software development, and cybersecurity.
+<p align="center">
+  <a href="https://github.com/kasikoel/Data-Analyser">Utility Bill Verification repo</a> &nbsp;·&nbsp;
+  <a href="https://github.com/kasikoel/Self-Aware-Camera">Self-Aware Camera repo</a> &nbsp;·&nbsp;
+  <a href="https://kasikoel.github.io/#projects">Full project case studies</a>
+</p>
 
-## Education
+<br>
 
-- **Nova Southeastern University** · M.S. in Data Analytics and Artificial Intelligence, expected May 2027. Graduate GPA 4.00/4.00.
-- **University of Central Arkansas** · B.S. in Computer Science and B.S. in Cybersecurity, with a concentration in Cyberphysical Security. Degrees earned in December 2025.
+<p align="center">
+  <a href="https://kasikoel.github.io/#northstar">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/section-northstar-dark.svg">
+      <img src="assets/section-northstar-light.svg" alt="Build a reliable data warehouse — NorthStar Retail Intelligence reconciled 119,352 sales lines and preserved effective-dated customer history." width="100%">
+    </picture>
+  </a>
+</p>
 
-## Technical expertise
+<p align="center">
+  <a href="https://kasikoel.github.io/#simplifiedwaste">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/section-simplifiedwaste-dark.svg">
+      <img src="assets/section-simplifiedwaste-light.svg" alt="Coordinate waste collection — SimplifiedWaste prototype covers scheduling, map and GPS workflows, QR-coded bins, and language settings." width="100%">
+    </picture>
+  </a>
+</p>
 
-<table>
-  <thead><tr><th>Domain</th><th>Project and coursework experience</th></tr></thead>
-  <tbody>
-    <tr><td>Programming languages</td><td><img src="assets/python.svg" width="18" height="18" alt=""> Python · <img src="assets/typescript.svg" width="18" height="18" alt=""> TypeScript · JavaScript · SQL · Java · C++ · Bash</td></tr>
-    <tr><td>Data engineering</td><td><img src="assets/dbt.svg" width="18" height="18" alt=""> dbt Core · ETL · dimensional modeling · Type 2 customer history</td></tr>
-    <tr><td>Analytics and business intelligence</td><td>Power BI · DAX · Excel · pandas · data reconciliation · semantic models</td></tr>
-    <tr><td>AI and machine learning</td><td><img src="assets/scikitlearn.svg" width="18" height="18" alt=""> scikit-learn · YOLOv8 · forecasting and anomaly detection experiments</td></tr>
-    <tr><td>Databases</td><td><img src="assets/postgresql.svg" width="18" height="18" alt=""> PostgreSQL · PostGIS · SQLite · Oracle SQL coursework</td></tr>
-    <tr><td>Frontend development</td><td><img src="assets/react.svg" width="18" height="18" alt=""> React · Next.js · Streamlit</td></tr>
-    <tr><td>Backend development</td><td><img src="assets/fastapi.svg" width="18" height="18" alt=""> FastAPI · Flask · Node.js · Express</td></tr>
-    <tr><td>Cloud computing</td><td><img src="assets/supabase.svg" width="18" height="18" alt=""> Supabase · hosted PostgreSQL coursework</td></tr>
-    <tr><td>DevOps</td><td><img src="assets/docker.svg" width="18" height="18" alt=""> Docker Compose configuration · GitHub Actions CI configuration</td></tr>
-    <tr><td>Cybersecurity</td><td>Cyberphysical security coursework · access controls · patch follow-up · least-privilege analytics</td></tr>
-    <tr><td>Development tools</td><td><img src="assets/git.svg" width="18" height="18" alt=""> Git · GitHub · pytest</td></tr>
-  </tbody>
+<br>
+
+<p align="center">
+  <a href="https://github.com/kasikoel/Self-Aware-Camera">
+    <img src="assets/section-camera-dark.svg" alt="Score detection reliability — Self-Aware Camera combines object detections with available device signals and returns a detection trust score." width="100%">
+  </a>
+</p>
+
+<p align="center">
+  <img src="assets/expertise-panel-dark.svg" alt="Technical expertise across 11 domains: Programming languages, Data engineering, Analytics and BI, AI and machine learning, Databases, Frontend development, Backend development, Cloud computing, DevOps, Cybersecurity, and Development tools." width="100%">
+</p>
+
+<p align="center">
+  <img src="assets/research-dark.svg" alt="Research interests covering data quality, anomaly detection, machine learning, artificial intelligence, business intelligence, information systems, and knowledge management. Unpublished graduate manuscript compares deterministic and unsupervised methods in synthetic BI transactions." width="100%">
+</p>
+
+<p align="center">
+  <a href="https://github.com/kasikoel#contribution-activity">
+    <img src="assets/github-activity.svg" alt="Track GitHub activity — saved snapshot of public contribution calendar, streaks, and owned public repositories." width="100%">
+  </a>
+</p>
+
+<p align="center">
+  <sub>Counts reflect the public profile calendar over the displayed period. <a href="https://github.com/kasikoel#contribution-activity">View current activity on GitHub</a>.</sub>
+</p>
+
+<p align="center">
+  <img src="assets/workflows-dark.svg" alt="Build reliable data workflows — pipelines for Utility Bill Verification, NorthStar Retail Intelligence, and Self-Aware Camera." width="100%">
+</p>
+
+<br>
+
+<h2 align="center">See the projects in context</h2>
+<p align="center">A closer look at bill validation and collection workflows.</p>
+
+<table align="center">
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/kasikoel/Data-Analyser"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/context-utility-dark.svg"><img src="assets/context-utility.svg" alt="Utility Bill Verification workflow preview" width="100%"></picture></a>
+      <br><strong><a href="https://github.com/kasikoel/Data-Analyser">Utility Bill Verification</a></strong>
+      <br><sub>Deterministic PDF-to-Excel reconciliation with provider-specific parsing and Excel exports for Power BI.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kasikoel.github.io/#simplifiedwaste"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/context-simplifiedwaste-dark.svg"><img src="assets/context-simplifiedwaste.svg" alt="SimplifiedWaste mobile prototype preview" width="100%"></picture></a>
+      <br><strong><a href="https://kasikoel.github.io/#simplifiedwaste">SimplifiedWaste</a></strong>
+      <br><sub>A waste collection platform prototype for households, collectors, and administrators.</sub>
+    </td>
+  </tr>
 </table>
 
-## Featured projects
+<br>
 
-| Project | What I built |
-| --- | --- |
-| **NorthStar Retail Intelligence** | A locally tested PostgreSQL, dbt, and Power BI platform for historical retail analysis. It reconciled 119,352 sales lines and preserved effective-dated customer history. Forecasting and return-risk scoring are experiments. |
-| **SimplifiedWaste** | I co-founded a waste collection platform for households, collectors, and administrators. Local prototype materials cover scheduling, map and GPS workflows, QR-coded bins, and language settings. |
-| [**Utility Bill Verification**](https://github.com/kasikoel/Data-Analyser) | Deterministic PDF-to-Excel reconciliation with provider-specific parsing and Excel exports for Power BI. |
-| [**Self-Aware Camera**](https://github.com/kasikoel/Self-Aware-Camera) | An applied AI prototype that combines object detections with available device signals and returns a detection trust score. |
+<table>
+  <tr>
+    <td width="160" align="center" valign="middle">
+      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-identicon-dark.svg"><img src="assets/about-identicon.svg" alt="kasikoel identicon" width="128" height="128"></picture>
+    </td>
+    <td valign="middle">
+      <h3>“I’m passionate about data. I turn raw data into insights people can act on and build software that keeps it reliable and secure.”</h3>
+      <p><strong>Eliada Mwamba</strong> · <code>kasikoel</code><br>
+      My work brings together analytics engineering, data engineering, software development, and cybersecurity.</p>
+      <p><strong>Nova Southeastern University</strong><br>
+      M.S. in Data Analytics and Artificial Intelligence, expected May 2027. Graduate GPA 4.00/4.00.</p>
+      <p><strong>University of Central Arkansas</strong><br>
+      B.S. in Computer Science and B.S. in Cybersecurity, with a concentration in Cyberphysical Security. Degrees earned in December 2025.</p>
+    </td>
+  </tr>
+</table>
 
-**[See project case studies](https://kasikoel.github.io/#projects)**
+<br>
 
-## Research interests
+<h2 align="center">Frequently asked questions</h2>
 
-Data quality, anomaly detection, machine learning, artificial intelligence, business intelligence, information systems, knowledge management, and intelligent decision support. My unpublished graduate manuscript compares deterministic and unsupervised methods for detecting anomalies in synthetic BI transactions.
+<details>
+  <summary><strong>What kind of work do you do?</strong></summary>
+  <p>I build data platforms, deterministic validation pipelines, business intelligence semantic models, and applied AI prototypes with a focus on data quality, reliability, and least-privilege security.</p>
+</details>
 
-## GitHub statistics and contributions
+<details>
+  <summary><strong>What did you build for NorthStar Retail Intelligence?</strong></summary>
+  <p>A locally tested PostgreSQL, dbt Core, and Power BI platform for historical retail analysis. It reconciled 119,352 sales lines and preserved effective-dated Type 2 customer history. Forecasting and return-risk scoring are evaluated experiments.</p>
+</details>
 
-[![GitHub profile contribution calendar, current and longest streaks, and owned public repositories](assets/github-activity.svg)](https://github.com/kasikoel#contribution-activity)
+<details>
+  <summary><strong>What does SimplifiedWaste do?</strong></summary>
+  <p>I co-founded a waste collection platform for households, collectors, and administrators. Local prototype materials cover pickup scheduling, map and GPS workflows, QR-coded bins, and language settings.</p>
+</details>
 
-Counts reflect the public profile calendar over the displayed period. The card is a saved snapshot. [View current activity on GitHub](https://github.com/kasikoel).
+<details>
+  <summary><strong>How does Utility Bill Verification work?</strong></summary>
+  <p>A deterministic Python pipeline parses text-layer utility bill PDFs with provider-specific layouts, validates units and account records against Excel workbooks, flags discrepancies, and exports Power BI-ready tables. See <a href="https://github.com/kasikoel/Data-Analyser">Data-Analyser</a>.</p>
+</details>
 
-## Contact
+<details>
+  <summary><strong>What does the Self-Aware Camera measure?</strong></summary>
+  <p>An applied AI prototype that pairs YOLOv8 object detections with available device signals to produce a detection trust score and log events in SQLite via FastAPI. See <a href="https://github.com/kasikoel/Self-Aware-Camera">Self-Aware-Camera</a>.</p>
+</details>
 
-[LinkedIn](https://www.linkedin.com/in/eliada-kasiko-11a703297) · [GitHub](https://github.com/kasikoel) · [Portfolio and CV](https://kasikoel.github.io/#contact)
+<details>
+  <summary><strong>What are your research interests?</strong></summary>
+  <p>Data quality, anomaly detection, machine learning, artificial intelligence, business intelligence, information systems, knowledge management, and intelligent decision support. My unpublished graduate manuscript compares deterministic and unsupervised methods on synthetic BI transactions.</p>
+</details>
 
-<sub>Adapted from the <a href="https://www.gitskins.com/templates/community-data-science-5h56">Data Science template</a> by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> on <a href="https://www.gitskins.com/">GitSkins</a>.</sub>
+<details>
+  <summary><strong>Where can I see your portfolio and CV?</strong></summary>
+  <p>Visit <a href="https://kasikoel.github.io/">kasikoel.github.io</a> for full case studies and <a href="https://kasikoel.github.io/#contact">kasikoel.github.io/#contact</a> to download my CV.</p>
+</details>
+
+<br>
+
+<h2 align="center">Explore my work and get in touch</h2>
+
+<p align="center">
+  <a href="https://kasikoel.github.io/#contact">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/btn-contact-dark.svg">
+      <img src="assets/btn-contact-light.svg" alt="Portfolio and CV" height="40">
+    </picture>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/eliada-kasiko-11a703297">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg">
+      <img src="assets/btn-linkedin-light.svg" alt="LinkedIn" height="40">
+    </picture>
+  </a>
+</p>
+
+<br>
+
+<p align="center">
+  <sub>
+    <a href="https://github.com/kasikoel">GitHub</a> ·
+    <a href="https://www.linkedin.com/in/eliada-kasiko-11a703297">LinkedIn</a> ·
+    <a href="https://kasikoel.github.io/">Portfolio</a> ·
+    <a href="https://kasikoel.github.io/#contact">CV</a>
+    <br>
+    Adapted from the <a href="https://www.gitskins.com/templates/community-data-science-5h56">Data Science template</a> by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> on <a href="https://www.gitskins.com/">GitSkins</a>.
+  </sub>
+</p>

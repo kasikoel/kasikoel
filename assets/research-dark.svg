@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="338" viewBox="0 0 880 338" role="img" aria-labelledby="t d" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="t">Research interests</title>
+  <desc id="d">Seven research areas and unpublished graduate manuscript comparing deterministic and unsupervised anomaly detection methods in synthetic BI transactions.</desc>
+  <rect x="0.5" y="0.5" width="879" height="337" rx="4" fill="#1C1C1C" stroke="#484848"/>
+    <rect x="36" y="34" width="450" height="270" rx="4" fill="#262626" stroke="#484848"/>
+    <text x="52" y="55" fill="#C8C8C8" font-size="11" font-weight="600" letter-spacing="0.8">RESEARCH AREA</text>
+    <text x="292" y="55" fill="#C8C8C8" font-size="11" font-weight="600" letter-spacing="0.8">FOCUS</text>
+    <line x1="36" y1="66" x2="486" y2="66" stroke="#484848"/>
+      <text x="52" y="88" fill="#C8C8C8" font-size="13">Data quality</text>
+      <text x="292" y="88" fill="#F5F5F5" font-size="13" font-weight="500">Reconciliation</text>
+    <line x1="36" y1="100" x2="486" y2="100" stroke="#484848"/>
+      <text x="52" y="122" fill="#C8C8C8" font-size="13">Anomaly detection</text>
+      <text x="292" y="122" fill="#F5F5F5" font-size="13" font-weight="500">Synthetic BI data</text>
+    <line x1="36" y1="134" x2="486" y2="134" stroke="#484848"/>
+      <text x="52" y="156" fill="#C8C8C8" font-size="13">Machine learning</text>
+      <text x="292" y="156" fill="#F5F5F5" font-size="13" font-weight="500">Unsupervised methods</text>
+    <line x1="36" y1="168" x2="486" y2="168" stroke="#484848"/>
+      <text x="52" y="190" fill="#C8C8C8" font-size="13">Artificial intelligence</text>
+      <text x="292" y="190" fill="#F5F5F5" font-size="13" font-weight="500">Applied AI</text>
+    <line x1="36" y1="202" x2="486" y2="202" stroke="#484848"/>
+      <text x="52" y="224" fill="#C8C8C8" font-size="13">Business intelligence</text>
+      <text x="292" y="224" fill="#F5F5F5" font-size="13" font-weight="500">Analytics</text>
+    <line x1="36" y1="236" x2="486" y2="236" stroke="#484848"/>
+      <text x="52" y="258" fill="#C8C8C8" font-size="13">Information systems</text>
+      <text x="292" y="258" fill="#F5F5F5" font-size="13" font-weight="500">Decision support</text>
+    <line x1="36" y1="270" x2="486" y2="270" stroke="#484848"/>
+      <text x="52" y="292" fill="#C8C8C8" font-size="13">Knowledge management</text>
+      <text x="292" y="292" fill="#F5F5F5" font-size="13" font-weight="500">Data and insights</text>
+    <text x="526" y="128" fill="#F5F5F5" font-size="28" font-weight="700" letter-spacing="-0.6">Research</text>
+    <text x="526" y="162" fill="#F5F5F5" font-size="28" font-weight="700" letter-spacing="-0.6">interests</text>
+    <text x="526" y="198" fill="#C8C8C8" font-size="14">My unpublished graduate manuscript compares</text>
+    <text x="526" y="219" fill="#C8C8C8" font-size="14">deterministic and unsupervised methods for</text>
+    <text x="526" y="240" fill="#C8C8C8" font-size="14">detecting anomalies in synthetic BI transactions.</text>
+</svg>
