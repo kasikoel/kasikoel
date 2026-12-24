@@ -2,5 +2,5 @@
   <title id="t">Portfolio and CV</title>
   <desc id="d">Portfolio and CV</desc>
   <rect x="0.5" y="0.5" width="151" height="39" rx="4" fill="#202020" stroke="#202020"/>
-    <text x="76" y="25" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="600">Portfolio and CV</text>
+    <text x="76" y="25" text-anchor="middle" fill="#FFFFFF" font-size="13.5" font-weight="600">Portfolio and CV</text>
 </svg>

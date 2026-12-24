@@ -4,21 +4,21 @@
   <rect x="0.5" y="0.5" width="879" height="285" rx="4" fill="#1C1C1C" stroke="#484848"/>
     <text x="440" y="52" text-anchor="middle" fill="#F5F5F5" font-size="30" font-weight="700" letter-spacing="-0.7">Build reliable data workflows</text>
     <text x="440" y="78" text-anchor="middle" fill="#C8C8C8" font-size="14">Reconcile utility bills, model historical retail data, and combine signals to score detections.</text>
-    <text x="36" y="118" fill="#F5F5F5" font-size="13" font-weight="600">Utility Bill Verification</text>
+    <text x="36" y="118" fill="#F5F5F5" font-size="12.5" font-weight="600">01  Utility Bill Verification</text>
     <rect x="36" y="132" width="256" height="32" rx="4" fill="#262626" stroke="#484848"/>
         <text x="48" y="153" fill="#F5F5F5" font-size="12.5" font-weight="500">Provider PDF</text>
     <rect x="36" y="174" width="256" height="32" rx="4" fill="#262626" stroke="#484848"/>
         <text x="48" y="195" fill="#F5F5F5" font-size="12.5" font-weight="500">Deterministic validation</text>
     <rect x="36" y="216" width="256" height="32" rx="4" fill="#262626" stroke="#484848"/>
         <text x="48" y="237" fill="#F5F5F5" font-size="12.5" font-weight="500">Excel export for Power BI</text>
-    <text x="312" y="118" fill="#F5F5F5" font-size="13" font-weight="600">NorthStar Retail Intelligence</text>
+    <text x="312" y="118" fill="#F5F5F5" font-size="12.5" font-weight="600">02  NorthStar Retail Intelligence</text>
     <rect x="312" y="132" width="256" height="32" rx="4" fill="#262626" stroke="#484848"/>
         <text x="324" y="153" fill="#F5F5F5" font-size="12.5" font-weight="500">PostgreSQL data</text>
     <rect x="312" y="174" width="256" height="32" rx="4" fill="#262626" stroke="#484848"/>
         <text x="324" y="195" fill="#F5F5F5" font-size="12.5" font-weight="500">dbt dimensional models</text>
     <rect x="312" y="216" width="256" height="32" rx="4" fill="#262626" stroke="#484848"/>
         <text x="324" y="237" fill="#F5F5F5" font-size="12.5" font-weight="500">Reconciled Power BI measures</text>
-    <text x="588" y="118" fill="#F5F5F5" font-size="13" font-weight="600">Self-Aware Camera</text>
+    <text x="588" y="118" fill="#F5F5F5" font-size="12.5" font-weight="600">03  Self-Aware Camera</text>
     <rect x="588" y="132" width="256" height="32" rx="4" fill="#262626" stroke="#484848"/>
         <text x="600" y="153" fill="#F5F5F5" font-size="12.5" font-weight="500">Object detections</text>
     <rect x="588" y="174" width="256" height="32" rx="4" fill="#262626" stroke="#484848"/>

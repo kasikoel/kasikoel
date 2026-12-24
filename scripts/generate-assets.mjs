@@ -1,6 +1,7 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises'
 import { resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { renderActivitySvg } from './refresh-activity.mjs'
 
 const root = fileURLToPath(new URL('..', import.meta.url))
 const assetsDir = resolve(root, 'assets')
@@ -12,6 +13,7 @@ const LIGHT = {
   surface: '#F6F6F6',
   text: '#202020',
   muted: '#555555',
+  subtle: '#737373',
   border: '#D9D9D9',
   accent: '#202020',
   accentText: '#FFFFFF',
@@ -21,6 +23,7 @@ const DARK = {
   surface: '#262626',
   text: '#F5F5F5',
   muted: '#C8C8C8',
+  subtle: '#9A9A9A',
   border: '#484848',
   accent: '#F5F5F5',
   accentText: '#1C1C1C',
@@ -40,13 +43,13 @@ function esc(value) {
 function identiconGroup(x, y, size, bg = '#F6F6F6', fg = '#5AC1C2') {
   const s = size / 100
   return `<g transform="translate(${x} ${y}) scale(${s})">
-    <rect width="100" height="100" rx="12" fill="${bg}"/>
+    <rect width="100" height="100" rx="14" fill="${bg}"/>
     <g fill="${fg}">
-      <rect x="10" y="10" width="16" height="32"/>
-      <rect x="74" y="10" width="16" height="32"/>
-      <rect x="10" y="42" width="80" height="16"/>
-      <rect x="10" y="74" width="16" height="16"/>
-      <rect x="74" y="74" width="16" height="16"/>
+      <rect x="12" y="12" width="15" height="30"/>
+      <rect x="73" y="12" width="15" height="30"/>
+      <rect x="12" y="42" width="76" height="16"/>
+      <rect x="12" y="72" width="15" height="16"/>
+      <rect x="73" y="72" width="15" height="16"/>
     </g>
   </g>`
 }
@@ -59,20 +62,25 @@ function svgWrap(w, h, title, desc, body) {
 </svg>\n`
 }
 
-// 1. Hero banners (light + dark)
-function heroBanner(theme, name) {
+// 1. Editorial Hero Banner (light + dark)
+function heroBanner(theme) {
   const c = theme === 'dark' ? DARK : LIGHT
   const idBg = theme === 'dark' ? '#262626' : '#F6F6F6'
   return svgWrap(
-    880, 290,
-    'Eliada Mwamba — Data and applied AI',
+    880, 316,
+    'Eliada Kasiko — Data and applied AI',
     'I build data platforms and applied AI systems. Recent work includes a retail data warehouse, a utility-bill validation pipeline, and a computer vision prototype.',
-    `<rect x="0.5" y="0.5" width="879" height="289" rx="4" fill="${c.page}" stroke="${c.border}"/>
-    ${identiconGroup(414, 34, 52, idBg, '#5AC1C2')}
-    <text x="440" y="136" text-anchor="middle" fill="${c.text}" font-size="46" font-weight="700" letter-spacing="-1.2">Eliada Mwamba</text>
-    <text x="440" y="186" text-anchor="middle" fill="${c.text}" font-size="46" font-weight="700" letter-spacing="-1.2">Data and applied AI</text>
-    <text x="440" y="224" text-anchor="middle" fill="${c.muted}" font-size="16" font-weight="400">I build data platforms and applied AI systems. My recent work includes</text>
-    <text x="440" y="248" text-anchor="middle" fill="${c.muted}" font-size="16" font-weight="400">a retail data warehouse, a utility-bill validation pipeline, and a computer vision prototype.</text>`,
+    `<rect x="0.5" y="0.5" width="879" height="315" rx="4" fill="${c.page}" stroke="${c.border}"/>
+    <line x1="0.5" y1="38" x2="879.5" y2="38" stroke="${c.border}"/>
+    <text x="24" y="24" fill="${c.subtle}" font-size="10.5" font-weight="600" letter-spacing="1.2" font-family="${MONO}">KASIKOEL / PROFILE</text>
+    <text x="856" y="24" text-anchor="end" fill="${c.subtle}" font-size="10.5" font-weight="500" letter-spacing="1" font-family="${MONO}">DATA · APPLIED AI · ENGINEERING · RESEARCH</text>
+    ${identiconGroup(414, 58, 52, idBg, '#5AC1C2')}
+    <text x="440" y="160" text-anchor="middle" fill="${c.text}" font-size="50" font-weight="700" letter-spacing="-1.6">Eliada Kasiko</text>
+    <text x="440" y="196" text-anchor="middle" fill="${c.muted}" font-size="22" font-weight="500" letter-spacing="-0.4">Data platforms and applied AI</text>
+    <text x="440" y="232" text-anchor="middle" fill="${c.muted}" font-size="14.5" font-weight="400">I turn raw data into reliable systems and actionable insights — bringing together</text>
+    <text x="440" y="253" text-anchor="middle" fill="${c.muted}" font-size="14.5" font-weight="400">data engineering, analytics, software development, and cybersecurity.</text>
+    <line x1="0.5" y1="276" x2="879.5" y2="276" stroke="${c.border}"/>
+    <text x="440" y="300" text-anchor="middle" fill="${c.subtle}" font-size="11" font-family="${MONO}">M.S. Data Analytics &amp; AI (NSU)   ·   B.S. CS &amp; Cybersecurity (UCA)   ·   Python · SQL · dbt · Power BI</text>`,
   )
 }
 
@@ -87,7 +95,7 @@ function buttonSvg(label, width, primary, theme) {
     label,
     label,
     `<rect x="0.5" y="0.5" width="${width - 1}" height="39" rx="4" fill="${fill}" stroke="${stroke}"/>
-    <text x="${width / 2}" y="25" text-anchor="middle" fill="${textFill}" font-size="14" font-weight="600">${esc(label)}</text>`,
+    <text x="${width / 2}" y="25" text-anchor="middle" fill="${textFill}" font-size="13.5" font-weight="600">${esc(label)}</text>`,
   )
 }
 
@@ -96,56 +104,56 @@ function featuredTable(theme) {
   const c = theme === 'dark' ? DARK : LIGHT
   const groups = [
     ['Data platforms', [
-      ['1', 'NorthStar Retail Intelligence', 'Data warehouse', 'Local test'],
-      ['2', 'Historical customer records', 'dbt Core', 'Type 2'],
-      ['3', 'Power BI measures', 'Analytics', 'Reconciled'],
-      ['4', 'Utility Bill Verification', 'Data quality', 'Pipeline'],
-      ['5', 'Provider-specific PDF parsing', 'Excel exports', 'Implemented'],
+      ['01', 'NorthStar Retail Intelligence', 'Data warehouse', 'Local test'],
+      ['02', 'Historical customer records', 'dbt Core', 'Type 2'],
+      ['03', 'Power BI measures', 'Analytics', 'Reconciled'],
+      ['04', 'Utility Bill Verification', 'Data quality', 'Pipeline'],
+      ['05', 'Provider-specific PDF parsing', 'Excel exports', 'Implemented'],
     ]],
     ['Applied AI', [
-      ['6', 'Self-Aware Camera', 'Computer vision', 'Prototype'],
-      ['7', 'Detection reliability scoring', 'Object detection', 'Prototype'],
-      ['8', 'Forecasting and return-risk scoring', 'Machine learning', 'Experiment'],
+      ['06', 'Self-Aware Camera', 'Computer vision', 'Prototype'],
+      ['07', 'Detection reliability scoring', 'Object detection', 'Prototype'],
+      ['08', 'Forecasting and return-risk scoring', 'Machine learning', 'Experiment'],
     ]],
     ['Software development', [
-      ['9', 'SimplifiedWaste', 'Collection platform', 'Prototype'],
+      ['09', 'SimplifiedWaste', 'Collection platform', 'Prototype'],
       ['10', 'Scheduling and map workflows', 'GPS and maps', 'Prototype'],
       ['11', 'QR-coded bins and language settings', 'Platform features', 'Prototype'],
     ]],
   ]
   const w = 880
-  let y = 84
+  let y = 86
   const rows = []
   for (const [groupName, items] of groups) {
-    rows.push(`<rect x="1" y="${y}" width="${w - 2}" height="34" fill="${c.surface}"/>`)
+    rows.push(`<rect x="1" y="${y}" width="${w - 2}" height="32" fill="${c.surface}"/>`)
     rows.push(`<line x1="1" y1="${y}" x2="${w - 1}" y2="${y}" stroke="${c.border}"/>`)
-    rows.push(`<text x="24" y="${y + 22}" fill="${c.text}" font-size="12" font-weight="600">${esc(groupName)}<tspan dx="8" fill="${c.muted}" font-weight="400">${items.length}</tspan></text>`)
-    y += 34
+    rows.push(`<text x="24" y="${y + 21}" fill="${c.text}" font-size="11.5" font-weight="600">${esc(groupName)}<tspan dx="8" fill="${c.subtle}" font-weight="400" font-family="${MONO}">${items.length}</tspan></text>`)
+    y += 32
     for (const [idx, title, area, stage] of items) {
       rows.push(`<line x1="1" y1="${y}" x2="${w - 1}" y2="${y}" stroke="${c.border}"/>`)
-      rows.push(`<text x="24" y="${y + 25}" fill="${c.muted}" font-size="12" font-family="${MONO}">${esc(idx)}</text>`)
-      rows.push(`<text x="58" y="${y + 25}" fill="${c.text}" font-size="14" font-weight="500">${esc(title)}</text>`)
-      rows.push(`<text x="520" y="${y + 25}" fill="${c.muted}" font-size="13">${esc(area)}</text>`)
-      rows.push(`<text x="720" y="${y + 25}" fill="${c.text}" font-size="12" font-weight="500">${esc(stage)}</text>`)
-      y += 39
+      rows.push(`<text x="24" y="${y + 24}" fill="${c.subtle}" font-size="11.5" font-family="${MONO}">${esc(idx)}</text>`)
+      rows.push(`<text x="60" y="${y + 24}" fill="${c.text}" font-size="13.5" font-weight="500">${esc(title)}</text>`)
+      rows.push(`<text x="518" y="${y + 24}" fill="${c.muted}" font-size="13">${esc(area)}</text>`)
+      rows.push(`<text x="854" y="${y + 24}" text-anchor="end" fill="${c.text}" font-size="11.5" font-weight="500" font-family="${MONO}">${esc(stage)}</text>`)
+      y += 38
     }
   }
-  const h = y + 48
+  const h = y + 46
   return svgWrap(
     w, h,
     'kasikoel Featured projects',
     'Grouped table of 11 workstreams across Data platforms, Applied AI, and Software development.',
     `<rect x="0.5" y="0.5" width="${w - 1}" height="${h - 1}" rx="4" fill="${c.page}" stroke="${c.border}"/>
     <rect x="1" y="1" width="${w - 2}" height="52" rx="3" fill="${c.page}"/>
-    <text x="24" y="33" fill="${c.text}" font-size="15" font-weight="600">kasikoel / Featured projects</text>
-    <text x="856" y="33" text-anchor="end" fill="${c.muted}" font-size="12">Overview · By domain · Research</text>
+    <text x="24" y="32" fill="${c.text}" font-size="14.5" font-weight="600">kasikoel / Featured projects</text>
+    <text x="854" y="32" text-anchor="end" fill="${c.subtle}" font-size="11" font-family="${MONO}">OVERVIEW · BY DOMAIN · RESEARCH</text>
     <line x1="1" y1="53" x2="${w - 1}" y2="53" stroke="${c.border}"/>
-    <text x="58" y="73" fill="${c.muted}" font-size="12" font-weight="600">Title</text>
-    <text x="520" y="73" fill="${c.muted}" font-size="12" font-weight="600">Area</text>
-    <text x="720" y="73" fill="${c.muted}" font-size="12" font-weight="600">Stage</text>
+    <text x="60" y="74" fill="${c.subtle}" font-size="11" font-weight="600" font-family="${MONO}">TITLE</text>
+    <text x="518" y="74" fill="${c.subtle}" font-size="11" font-weight="600" font-family="${MONO}">AREA</text>
+    <text x="854" y="74" text-anchor="end" fill="${c.subtle}" font-size="11" font-weight="600" font-family="${MONO}">STAGE</text>
     ${rows.join('\n    ')}
     <line x1="1" y1="${y}" x2="${w - 1}" y2="${y}" stroke="${c.border}"/>
-    <text x="440" y="${y + 30}" text-anchor="middle" fill="${c.text}" font-size="13" font-weight="600" letter-spacing="0.2">Python   ·   PostgreSQL   ·   dbt   ·   Power BI   ·   GitHub</text>`,
+    <text x="440" y="${y + 28}" text-anchor="middle" fill="${c.muted}" font-size="12" font-weight="600" font-family="${MONO}">Python   ·   PostgreSQL   ·   dbt Core   ·   Power BI   ·   FastAPI   ·   GitHub</text>`,
   )
 }
 
@@ -157,16 +165,17 @@ function northstarCard(theme) {
     'Build a reliable data warehouse — NorthStar Retail Intelligence',
     'NorthStar Retail Intelligence is a locally tested PostgreSQL, dbt, and Power BI platform that reconciled 119,352 sales lines and preserved effective-dated customer history.',
     `<rect x="0.5" y="0.5" width="879" height="235" rx="4" fill="${c.page}" stroke="${c.border}"/>
-    <text x="40" y="70" fill="${c.text}" font-size="28" font-weight="700" letter-spacing="-0.6">Build a reliable</text>
-    <text x="40" y="104" fill="${c.text}" font-size="28" font-weight="700" letter-spacing="-0.6">data warehouse</text>
-    <text x="40" y="140" fill="${c.muted}" font-size="14">NorthStar Retail Intelligence is a locally tested</text>
-    <text x="40" y="161" fill="${c.muted}" font-size="14">PostgreSQL, dbt, and Power BI platform for</text>
-    <text x="40" y="182" fill="${c.muted}" font-size="14">historical retail analysis.</text>
+    <text x="40" y="54" fill="${c.subtle}" font-size="10.5" font-weight="600" letter-spacing="1.2" font-family="${MONO}">DATA WAREHOUSE</text>
+    <text x="40" y="88" fill="${c.text}" font-size="28" font-weight="700" letter-spacing="-0.6">Build a reliable</text>
+    <text x="40" y="120" fill="${c.text}" font-size="28" font-weight="700" letter-spacing="-0.6">data warehouse</text>
+    <text x="40" y="156" fill="${c.muted}" font-size="14">NorthStar Retail Intelligence is a locally tested</text>
+    <text x="40" y="177" fill="${c.muted}" font-size="14">PostgreSQL, dbt, and Power BI platform for</text>
+    <text x="40" y="198" fill="${c.muted}" font-size="14">historical retail analysis.</text>
     <rect x="440" y="28" width="400" height="180" rx="4" fill="${c.surface}" stroke="${c.border}"/>
     <text x="464" y="60" fill="${c.text}" font-size="16" font-weight="700">NorthStar Retail Intelligence</text>
-    <text x="464" y="80" fill="${c.muted}" font-size="12">Locally tested · 3 validation notes</text>
+    <text x="464" y="80" fill="${c.subtle}" font-size="11.5" font-family="${MONO}">Locally tested · 3 validation notes</text>
     <line x1="464" y1="96" x2="816" y2="96" stroke="${c.border}"/>
-    <text x="464" y="120" fill="${c.text}" font-size="13" font-weight="600">Warehouse validation</text>
+    <text x="464" y="120" fill="${c.text}" font-size="12.5" font-weight="600">Warehouse validation</text>
     <rect x="464" y="133" width="10" height="10" rx="2" fill="none" stroke="${c.text}" stroke-width="1.2"/>
     <text x="482" y="142" fill="${c.muted}" font-size="13">Reconciled 119,352 sales lines</text>
     <rect x="464" y="156" width="10" height="10" rx="2" fill="none" stroke="${c.text}" stroke-width="1.2"/>
@@ -186,7 +195,7 @@ function simplifiedwasteCard(theme) {
     'Co-founded waste collection platform prototype covering household, collector, and administrator workflows, GPS maps, QR-coded bins, and language settings.',
     `<rect x="0.5" y="0.5" width="879" height="235" rx="4" fill="${c.page}" stroke="${c.border}"/>
     <rect x="40" y="28" width="400" height="180" rx="4" fill="${c.surface}" stroke="${c.border}"/>
-    <text x="64" y="54" fill="${c.muted}" font-size="12" font-weight="600">Prototype · SimplifiedWaste</text>
+    <text x="64" y="54" fill="${c.subtle}" font-size="11.5" font-weight="600" font-family="${MONO}">PROTOTYPE · SIMPLIFIEDWASTE</text>
     <rect x="64" y="66" width="352" height="58" rx="4" fill="${c.page}" stroke="${c.border}"/>
     ${identiconGroup(78, 82, 24, idBg, '#5AC1C2')}
     <text x="114" y="88" fill="${c.text}" font-size="13" font-weight="600">Collection workflows</text>
@@ -195,10 +204,11 @@ function simplifiedwasteCard(theme) {
     ${identiconGroup(78, 150, 24, idBg, '#5AC1C2')}
     <text x="114" y="156" fill="${c.text}" font-size="13" font-weight="600">Bin identification and language</text>
     <text x="114" y="176" fill="${c.muted}" font-size="12">QR-coded bins and language settings.</text>
-    <text x="484" y="96" fill="${c.text}" font-size="28" font-weight="700" letter-spacing="-0.6">Coordinate waste</text>
-    <text x="484" y="130" fill="${c.text}" font-size="28" font-weight="700" letter-spacing="-0.6">collection</text>
-    <text x="484" y="164" fill="${c.muted}" font-size="14">I co-founded SimplifiedWaste, a waste collection</text>
-    <text x="484" y="185" fill="${c.muted}" font-size="14">platform for households, collectors, and admins.</text>`,
+    <text x="484" y="68" fill="${c.subtle}" font-size="10.5" font-weight="600" letter-spacing="1.2" font-family="${MONO}">PRODUCT ENGINEERING</text>
+    <text x="484" y="102" fill="${c.text}" font-size="28" font-weight="700" letter-spacing="-0.6">Coordinate waste</text>
+    <text x="484" y="134" fill="${c.text}" font-size="28" font-weight="700" letter-spacing="-0.6">collection</text>
+    <text x="484" y="168" fill="${c.muted}" font-size="14">I co-founded SimplifiedWaste, a waste collection</text>
+    <text x="484" y="189" fill="${c.muted}" font-size="14">platform for households, collectors, and admins.</text>`,
   )
 }
 
@@ -217,26 +227,30 @@ function selfAwareCameraDark() {
   }).join('')
   const dots = pts.map(([x, y]) => `<circle cx="${x}" cy="${y}" r="3.2" fill="#F5F5F5"/><circle cx="${x}" cy="${y}" r="7" fill="none" stroke="#686868" stroke-width="0.8"/>`).join('')
   return svgWrap(
-    880, 276,
+    880, 286,
     'Score detection reliability — Self-Aware Camera',
     'Monochrome constellation diagram for Self-Aware Camera, which combines object detections with available device signals to return a detection trust score.',
-    `<rect x="0.5" y="0.5" width="879" height="275" rx="4" fill="${c.page}" stroke="${c.border}"/>
-    <rect x="36" y="28" width="400" height="220" rx="4" fill="${c.surface}" stroke="${c.border}"/>
-    <text x="56" y="52" fill="${c.muted}" font-size="12" font-weight="600">kasikoel · Self-Aware Camera</text>
+    `<rect x="0.5" y="0.5" width="879" height="285" rx="4" fill="${c.page}" stroke="${c.border}"/>
+    <rect x="36" y="28" width="400" height="230" rx="4" fill="${c.surface}" stroke="${c.border}"/>
+    <text x="56" y="52" fill="${c.muted}" font-size="11.5" font-weight="600" font-family="${MONO}">kasikoel · Self-Aware Camera</text>
     <line x1="36" y1="64" x2="436" y2="64" stroke="${c.border}"/>
-    <ellipse cx="${cx}" cy="${cy}" rx="126" ry="70" fill="none" stroke="#3A3A3A" stroke-dasharray="2 4"/>
-    <ellipse cx="${cx}" cy="${cy}" rx="74" ry="42" fill="none" stroke="#3A3A3A" stroke-dasharray="2 4"/>
+    <line x1="56" y1="${cy}" x2="416" y2="${cy}" stroke="#333333" stroke-width="0.8"/>
+    <line x1="${cx}" y1="74" x2="${cx}" y2="224" stroke="#333333" stroke-width="0.8"/>
+    <ellipse cx="${cx}" cy="${cy}" rx="126" ry="70" fill="none" stroke="#3D3D3D" stroke-dasharray="2 4"/>
+    <ellipse cx="${cx}" cy="${cy}" rx="74" ry="42" fill="none" stroke="#3D3D3D" stroke-dasharray="2 4"/>
     ${ringLinks}
     ${lines}
     ${dots}
-    <circle cx="${cx}" cy="${cy}" r="14" fill="none" stroke="#8C8C8C" stroke-width="1"/>
+    <circle cx="${cx}" cy="${cy}" r="14" fill="none" stroke="#9A9A9A" stroke-width="1"/>
     <circle cx="${cx}" cy="${cy}" r="6" fill="#F5F5F5"/>
-    <text x="56" y="236" fill="${c.muted}" font-size="11">Prototype · Applied AI · Sensor fusion</text>
-    <text x="484" y="108" fill="${c.text}" font-size="28" font-weight="700" letter-spacing="-0.6">Score detection</text>
-    <text x="484" y="142" fill="${c.text}" font-size="28" font-weight="700" letter-spacing="-0.6">reliability</text>
-    <text x="484" y="176" fill="${c.muted}" font-size="14">Self-Aware Camera combines object detections</text>
-    <text x="484" y="197" fill="${c.muted}" font-size="14">with available device signals and returns a</text>
-    <text x="484" y="218" fill="${c.muted}" font-size="14">detection trust score.</text>`,
+    <line x1="36" y1="228" x2="436" y2="228" stroke="${c.border}"/>
+    <text x="56" y="246" fill="${c.subtle}" font-size="10.5" font-family="${MONO}">01 DETECT   →   02 SCORE   →   03 LOG</text>
+    <text x="484" y="84" fill="${c.subtle}" font-size="10.5" font-weight="600" letter-spacing="1.2" font-family="${MONO}">APPLIED AI</text>
+    <text x="484" y="118" fill="${c.text}" font-size="28" font-weight="700" letter-spacing="-0.6">Score detection</text>
+    <text x="484" y="150" fill="${c.text}" font-size="28" font-weight="700" letter-spacing="-0.6">reliability</text>
+    <text x="484" y="184" fill="${c.muted}" font-size="14">Self-Aware Camera combines object detections</text>
+    <text x="484" y="205" fill="${c.muted}" font-size="14">with available device signals and returns a</text>
+    <text x="484" y="226" fill="${c.muted}" font-size="14">detection trust score.</text>`,
   )
 }
 
@@ -257,13 +271,13 @@ function expertisePanelDark() {
     ['Development tools', 'Git · GitHub · pytest'],
   ]
   const rowH = 38
-  const startY = 128
-  const h = startY + rows.length * rowH + 24
+  const startY = 132
+  const h = startY + rows.length * rowH + 26
   const body = rows.map(([domain, stack], i) => {
     const y = startY + i * rowH
     return `<line x1="36" y1="${y}" x2="844" y2="${y}" stroke="${c.border}"/>
       <text x="52" y="${y + 24}" fill="${c.text}" font-size="13" font-weight="600">${esc(domain)}</text>
-      <text x="244" y="${y + 24}" fill="${c.muted}" font-size="13">${esc(stack)}</text>`
+      <text x="246" y="${y + 24}" fill="${c.muted}" font-size="13">${esc(stack)}</text>`
   }).join('\n    ')
   return svgWrap(
     880, h,
@@ -272,9 +286,9 @@ function expertisePanelDark() {
     `<rect x="0.5" y="0.5" width="879" height="${h - 1}" rx="4" fill="${c.page}" stroke="${c.border}"/>
     <text x="440" y="54" text-anchor="middle" fill="${c.text}" font-size="32" font-weight="700" letter-spacing="-0.8">Technical expertise</text>
     <text x="440" y="80" text-anchor="middle" fill="${c.muted}" font-size="14">Tools and methods from projects and coursework, from data modeling to secure software.</text>
-    <rect x="36" y="96" width="808" height="${h - 120}" rx="4" fill="${c.surface}" stroke="${c.border}"/>
-    <text x="52" y="118" fill="${c.text}" font-size="12" font-weight="600">kasikoel / Technical expertise</text>
-    <text x="828" y="118" text-anchor="end" fill="${c.muted}" font-size="11">Skills by domain · Tools · Coursework</text>
+    <rect x="36" y="100" width="808" height="${h - 126}" rx="4" fill="${c.surface}" stroke="${c.border}"/>
+    <text x="52" y="122" fill="${c.text}" font-size="12" font-weight="600">kasikoel / Technical expertise</text>
+    <text x="828" y="122" text-anchor="end" fill="${c.subtle}" font-size="10.5" font-family="${MONO}">SKILLS · TOOLS · COURSEWORK</text>
     ${body}`,
   )
 }
@@ -306,67 +320,25 @@ function researchDark() {
     'Seven research areas and unpublished graduate manuscript comparing deterministic and unsupervised anomaly detection methods in synthetic BI transactions.',
     `<rect x="0.5" y="0.5" width="879" height="${h - 1}" rx="4" fill="${c.page}" stroke="${c.border}"/>
     <rect x="36" y="34" width="450" height="${h - 68}" rx="4" fill="${c.surface}" stroke="${c.border}"/>
-    <text x="52" y="55" fill="${c.muted}" font-size="11" font-weight="600" letter-spacing="0.8">RESEARCH AREA</text>
-    <text x="292" y="55" fill="${c.muted}" font-size="11" font-weight="600" letter-spacing="0.8">FOCUS</text>
+    <text x="52" y="55" fill="${c.subtle}" font-size="10.5" font-weight="600" letter-spacing="0.8" font-family="${MONO}">RESEARCH AREA</text>
+    <text x="292" y="55" fill="${c.subtle}" font-size="10.5" font-weight="600" letter-spacing="0.8" font-family="${MONO}">FOCUS</text>
     ${rows}
-    <text x="526" y="128" fill="${c.text}" font-size="28" font-weight="700" letter-spacing="-0.6">Research</text>
-    <text x="526" y="162" fill="${c.text}" font-size="28" font-weight="700" letter-spacing="-0.6">interests</text>
-    <text x="526" y="198" fill="${c.muted}" font-size="14">My unpublished graduate manuscript compares</text>
-    <text x="526" y="219" fill="${c.muted}" font-size="14">deterministic and unsupervised methods for</text>
-    <text x="526" y="240" fill="${c.muted}" font-size="14">detecting anomalies in synthetic BI transactions.</text>`,
+    <text x="526" y="102" fill="${c.subtle}" font-size="10.5" font-weight="600" letter-spacing="1.2" font-family="${MONO}">GRADUATE RESEARCH</text>
+    <text x="526" y="136" fill="${c.text}" font-size="28" font-weight="700" letter-spacing="-0.6">Research</text>
+    <text x="526" y="168" fill="${c.text}" font-size="28" font-weight="700" letter-spacing="-0.6">interests</text>
+    <text x="526" y="204" fill="${c.muted}" font-size="14">My unpublished graduate manuscript compares</text>
+    <text x="526" y="225" fill="${c.muted}" font-size="14">deterministic and unsupervised methods for</text>
+    <text x="526" y="246" fill="${c.muted}" font-size="14">detecting anomalies in synthetic BI transactions.</text>`,
   )
 }
 
-// 9. Dark GitHub activity card (live refreshed data, monochrome style guide)
-function activityDark({ calendar, repoCount, capturedAt }) {
-  const c = DARK
-  const palette = ['#353535', '#5C5C5C', '#8C8C8C', '#C8C8C8', '#F5F5F5']
-  const offset = new Date(calendar.days[0].date + 'T00:00:00Z').getUTCDay()
-  const tiles = calendar.days.map(({ count, date, level }, idx) => {
-    const pos = offset + idx
-    const col = Math.floor(pos / 7)
-    const row = pos % 7
-    const x = (412 + col * 8).toFixed(1)
-    return `<rect x="${x}" y="${120 + row * 10.5}" width="6" height="8" rx="1" fill="${palette[level]}"><title>${esc(date)} · ${count} contributions</title></rect>`
-  }).join('')
-  const stats = [
-    [String(calendar.total), 'Contributions'],
-    [`${calendar.current}d`, 'Current streak'],
-    [`${calendar.longest}d`, 'Longest streak'],
-    [String(repoCount), 'Public repos'],
-  ]
-  const statEls = stats.map(([val, label], i) => {
-    const x = 412 + i * 106
-    return `<text x="${x}" y="82" fill="${c.text}" font-size="24" font-weight="700">${esc(val)}</text>
-      <text x="${x}" y="100" fill="${c.muted}" font-size="11">${esc(label)}</text>`
-  }).join('')
-  const start = calendar.days[0].date
-  const end = calendar.days.at(-1).date
-  const snap = capturedAt.slice(0, 10)
-  return svgWrap(
-    880, 248,
-    'Track GitHub activity',
-    `GitHub activity snapshot ${snap}: ${calendar.total} contributions, ${calendar.current}d current streak, ${calendar.longest}d longest streak, ${repoCount} owned public repositories.`,
-    `<rect x="0.5" y="0.5" width="879" height="247" rx="4" fill="${c.page}" stroke="${c.border}"/>
-    <text x="40" y="96" fill="${c.text}" font-size="28" font-weight="700" letter-spacing="-0.6">Track GitHub</text>
-    <text x="40" y="130" fill="${c.text}" font-size="28" font-weight="700" letter-spacing="-0.6">activity</text>
-    <text x="40" y="164" fill="${c.muted}" font-size="14">A saved snapshot of my public GitHub activity,</text>
-    <text x="40" y="185" fill="${c.muted}" font-size="14">contributions, streaks, and public repositories.</text>
-    <rect x="388" y="28" width="464" height="192" rx="4" fill="${c.surface}" stroke="${c.border}"/>
-    <text x="412" y="54" fill="${c.text}" font-size="13" font-weight="600">GitHub activity</text>
-    ${statEls}
-    ${tiles}
-    <text x="412" y="210" fill="${c.muted}" font-size="10.5">${esc(start)} to ${esc(end)} · Snapshot ${esc(snap)}</text>`,
-  )
-}
-
-// 10. Dark 3-column data workflows
+// 9. Dark 3-column data workflows
 function workflowsDark() {
   const c = DARK
   const cols = [
-    ['Utility Bill Verification', ['Provider PDF', 'Deterministic validation', 'Excel export for Power BI']],
-    ['NorthStar Retail Intelligence', ['PostgreSQL data', 'dbt dimensional models', 'Reconciled Power BI measures']],
-    ['Self-Aware Camera', ['Object detections', 'Available device signals', 'Detection trust score']],
+    ['01  Utility Bill Verification', ['Provider PDF', 'Deterministic validation', 'Excel export for Power BI']],
+    ['02  NorthStar Retail Intelligence', ['PostgreSQL data', 'dbt dimensional models', 'Reconciled Power BI measures']],
+    ['03  Self-Aware Camera', ['Object detections', 'Available device signals', 'Detection trust score']],
   ]
   const colSvg = cols.map(([heading, steps], idx) => {
     const x = 36 + idx * 276
@@ -375,7 +347,7 @@ function workflowsDark() {
       return `<rect x="${x}" y="${y}" width="256" height="32" rx="4" fill="${c.surface}" stroke="${c.border}"/>
         <text x="${x + 12}" y="${y + 21}" fill="${c.text}" font-size="12.5" font-weight="500">${esc(step)}</text>`
     }).join('\n    ')
-    return `<text x="${x}" y="118" fill="${c.text}" font-size="13" font-weight="600">${esc(heading)}</text>\n    ${boxes}`
+    return `<text x="${x}" y="118" fill="${c.text}" font-size="12.5" font-weight="600">${esc(heading)}</text>\n    ${boxes}`
   }).join('\n    ')
   return svgWrap(
     880, 286,
@@ -388,7 +360,7 @@ function workflowsDark() {
   )
 }
 
-// 11. Context preview cards (2-up, 430px wide)
+// 10. Context preview cards (2-up, 430px wide)
 function contextUtility(theme = 'light') {
   const c = theme === 'dark' ? DARK : LIGHT
   return svgWrap(
@@ -397,11 +369,12 @@ function contextUtility(theme = 'light') {
     'Command preview showing Provider PDF received, validation of provider-specific fields, reconciling totals, and Excel export for Power BI.',
     `<rect x="0.5" y="0.5" width="429" height="239" rx="4" fill="${c.surface}" stroke="${c.border}"/>
     <rect x="20" y="20" width="390" height="200" rx="4" fill="#1C1C1C" stroke="#484848"/>
-    <text x="40" y="54" fill="#C8C8C8" font-family="${MONO}" font-size="12"># Utility Bill Verification</text>
-    <text x="40" y="88" fill="#F5F5F5" font-family="${MONO}" font-size="12.5">Provider PDF received</text>
-    <text x="40" y="116" fill="#F5F5F5" font-family="${MONO}" font-size="12.5">Validate provider-specific fields</text>
-    <text x="40" y="144" fill="#F5F5F5" font-family="${MONO}" font-size="12.5">Reconcile totals against workbook</text>
-    <text x="40" y="172" fill="#C8C8C8" font-family="${MONO}" font-size="12.5">Export Excel tables for Power BI</text>`,
+    <text x="40" y="54" fill="#9A9A9A" font-family="${MONO}" font-size="11.5"># Utility Bill Verification</text>
+    <line x1="20" y1="68" x2="410" y2="68" stroke="#333333"/>
+    <text x="40" y="96" fill="#F5F5F5" font-family="${MONO}" font-size="12">Provider PDF received</text>
+    <text x="40" y="124" fill="#F5F5F5" font-family="${MONO}" font-size="12">Validate provider-specific fields</text>
+    <text x="40" y="152" fill="#F5F5F5" font-family="${MONO}" font-size="12">Reconcile totals against workbook</text>
+    <text x="40" y="180" fill="#C8C8C8" font-family="${MONO}" font-size="12">Export Excel tables for Power BI</text>`,
   )
 }
 
@@ -413,7 +386,7 @@ function contextSimplifiedwaste(theme = 'light') {
     'Two mobile frames illustrating Collections (schedule pickups, GPS workflow, QR bins) and Pickup details (collection schedule, map, language settings).',
     `<rect x="0.5" y="0.5" width="429" height="239" rx="4" fill="${c.surface}" stroke="${c.border}"/>
     <rect x="44" y="24" width="160" height="192" rx="10" fill="#1C1C1C" stroke="#484848"/>
-    <text x="60" y="48" fill="#C8C8C8" font-size="10">9:41</text>
+    <text x="60" y="48" fill="#9A9A9A" font-size="10">9:41</text>
     <text x="60" y="76" fill="#F5F5F5" font-size="16" font-weight="700">Collections</text>
     <rect x="60" y="92" width="128" height="28" rx="4" fill="#262626" stroke="#484848"/>
     <text x="70" y="110" fill="#F5F5F5" font-size="10.5">Schedule pickups</text>
@@ -422,7 +395,7 @@ function contextSimplifiedwaste(theme = 'light') {
     <rect x="60" y="164" width="128" height="28" rx="4" fill="#262626" stroke="#484848"/>
     <text x="70" y="182" fill="#F5F5F5" font-size="10.5">Manage QR bins</text>
     <rect x="226" y="34" width="160" height="182" rx="10" fill="#1C1C1C" stroke="#484848"/>
-    <text x="242" y="58" fill="#C8C8C8" font-size="10">9:41</text>
+    <text x="242" y="58" fill="#9A9A9A" font-size="10">9:41</text>
     <text x="242" y="86" fill="#F5F5F5" font-size="15" font-weight="700">Pickup details</text>
     <rect x="242" y="102" width="128" height="26" rx="4" fill="#262626" stroke="#484848"/>
     <text x="252" y="119" fill="#C8C8C8" font-size="10.5">Collection schedule</text>
@@ -433,24 +406,35 @@ function contextSimplifiedwaste(theme = 'light') {
   )
 }
 
-function aboutIdenticon(theme = 'light') {
+// 11. Editorial About & Education Card (replaces bordered HTML table)
+function aboutCard(theme = 'light') {
   const c = theme === 'dark' ? DARK : LIGHT
   return svgWrap(
-    140, 140,
-    'kasikoel identicon mark',
-    'Teal geometric identicon matching the GitHub profile avatar.',
-    `<circle cx="70" cy="70" r="69" fill="${c.surface}" stroke="${c.border}"/>
-    <g transform="translate(26 26) scale(0.88)" fill="#5AC1C2">
-      <rect x="10" y="10" width="16" height="32"/>
-      <rect x="74" y="10" width="16" height="32"/>
-      <rect x="10" y="42" width="80" height="16"/>
-      <rect x="10" y="74" width="16" height="16"/>
-      <rect x="74" y="74" width="16" height="16"/>
-    </g>`,
+    880, 250,
+    'About Eliada Kasiko and education',
+    'Eliada Kasiko (kasikoel). Nova Southeastern University, M.S. in Data Analytics and Artificial Intelligence, GPA 4.00/4.00. University of Central Arkansas, B.S. in Computer Science and B.S. in Cybersecurity, December 2025.',
+    `<rect x="0.5" y="0.5" width="879" height="249" rx="4" fill="${c.page}" stroke="${c.border}"/>
+    <circle cx="110" cy="125" r="64" fill="${c.surface}" stroke="${c.border}"/>
+    <g transform="translate(70 85) scale(0.8)" fill="#5AC1C2">
+      <rect x="12" y="12" width="15" height="30"/>
+      <rect x="73" y="12" width="15" height="30"/>
+      <rect x="12" y="42" width="76" height="16"/>
+      <rect x="12" y="72" width="15" height="16"/>
+      <rect x="73" y="72" width="15" height="16"/>
+    </g>
+    <text x="212" y="64" fill="${c.text}" font-size="19" font-weight="600" letter-spacing="-0.3">“I’m passionate about data. I turn raw data into insights</text>
+    <text x="212" y="90" fill="${c.text}" font-size="19" font-weight="600" letter-spacing="-0.3">people can act on and build software that keeps it reliable.”</text>
+    <text x="212" y="120" fill="${c.text}" font-size="13" font-weight="600">Eliada Kasiko<tspan dx="10" fill="${c.subtle}" font-weight="400" font-family="${MONO}">@kasikoel</tspan></text>
+    <line x1="212" y1="140" x2="840" y2="140" stroke="${c.border}"/>
+    <text x="212" y="168" fill="${c.subtle}" font-size="10.5" font-weight="600" letter-spacing="1" font-family="${MONO}">GRADUATE</text>
+    <text x="212" y="190" fill="${c.text}" font-size="13.5" font-weight="600">Nova Southeastern University</text>
+    <text x="212" y="210" fill="${c.muted}" font-size="12.5">M.S. Data Analytics &amp; AI · GPA 4.00/4.00</text>
+    <text x="556" y="168" fill="${c.subtle}" font-size="10.5" font-weight="600" letter-spacing="1" font-family="${MONO}">UNDERGRADUATE · DEC 2025</text>
+    <text x="556" y="190" fill="${c.text}" font-size="13.5" font-weight="600">University of Central Arkansas</text>
+    <text x="556" y="210" fill="${c.muted}" font-size="12.5">B.S. Computer Science &amp; B.S. Cybersecurity</text>`,
   )
 }
 
-// Read live data passed via arg or fallback to existing scratch snapshot
 const dataPath = process.argv[2]
 if (!dataPath) {
   console.error('Usage: node scripts/generate-assets.mjs <path-to-live-github-json>')
@@ -478,14 +462,14 @@ const outputs = {
   'section-camera-dark.svg': selfAwareCameraDark(),
   'expertise-panel-dark.svg': expertisePanelDark(),
   'research-dark.svg': researchDark(),
-  'github-activity.svg': activityDark(live),
+  'github-activity.svg': renderActivitySvg(live),
   'workflows-dark.svg': workflowsDark(),
   'context-utility.svg': contextUtility('light'),
   'context-utility-dark.svg': contextUtility('dark'),
   'context-simplifiedwaste.svg': contextSimplifiedwaste('light'),
   'context-simplifiedwaste-dark.svg': contextSimplifiedwaste('dark'),
-  'about-identicon.svg': aboutIdenticon('light'),
-  'about-identicon-dark.svg': aboutIdenticon('dark'),
+  'section-about-light.svg': aboutCard('light'),
+  'section-about-dark.svg': aboutCard('dark'),
 }
 
 for (const [file, content] of Object.entries(outputs)) {

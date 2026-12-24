@@ -2,5 +2,5 @@
   <title id="t">LinkedIn</title>
   <desc id="d">LinkedIn</desc>
   <rect x="0.5" y="0.5" width="107" height="39" rx="4" fill="#1C1C1C" stroke="#484848"/>
-    <text x="54" y="25" text-anchor="middle" fill="#F5F5F5" font-size="14" font-weight="600">LinkedIn</text>
+    <text x="54" y="25" text-anchor="middle" fill="#F5F5F5" font-size="13.5" font-weight="600">LinkedIn</text>
 </svg>

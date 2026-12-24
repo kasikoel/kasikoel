@@ -2,16 +2,17 @@
   <title id="t">Build a reliable data warehouse — NorthStar Retail Intelligence</title>
   <desc id="d">NorthStar Retail Intelligence is a locally tested PostgreSQL, dbt, and Power BI platform that reconciled 119,352 sales lines and preserved effective-dated customer history.</desc>
   <rect x="0.5" y="0.5" width="879" height="235" rx="4" fill="#1C1C1C" stroke="#484848"/>
-    <text x="40" y="70" fill="#F5F5F5" font-size="28" font-weight="700" letter-spacing="-0.6">Build a reliable</text>
-    <text x="40" y="104" fill="#F5F5F5" font-size="28" font-weight="700" letter-spacing="-0.6">data warehouse</text>
-    <text x="40" y="140" fill="#C8C8C8" font-size="14">NorthStar Retail Intelligence is a locally tested</text>
-    <text x="40" y="161" fill="#C8C8C8" font-size="14">PostgreSQL, dbt, and Power BI platform for</text>
-    <text x="40" y="182" fill="#C8C8C8" font-size="14">historical retail analysis.</text>
+    <text x="40" y="54" fill="#9A9A9A" font-size="10.5" font-weight="600" letter-spacing="1.2" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">DATA WAREHOUSE</text>
+    <text x="40" y="88" fill="#F5F5F5" font-size="28" font-weight="700" letter-spacing="-0.6">Build a reliable</text>
+    <text x="40" y="120" fill="#F5F5F5" font-size="28" font-weight="700" letter-spacing="-0.6">data warehouse</text>
+    <text x="40" y="156" fill="#C8C8C8" font-size="14">NorthStar Retail Intelligence is a locally tested</text>
+    <text x="40" y="177" fill="#C8C8C8" font-size="14">PostgreSQL, dbt, and Power BI platform for</text>
+    <text x="40" y="198" fill="#C8C8C8" font-size="14">historical retail analysis.</text>
     <rect x="440" y="28" width="400" height="180" rx="4" fill="#262626" stroke="#484848"/>
     <text x="464" y="60" fill="#F5F5F5" font-size="16" font-weight="700">NorthStar Retail Intelligence</text>
-    <text x="464" y="80" fill="#C8C8C8" font-size="12">Locally tested · 3 validation notes</text>
+    <text x="464" y="80" fill="#9A9A9A" font-size="11.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">Locally tested · 3 validation notes</text>
     <line x1="464" y1="96" x2="816" y2="96" stroke="#484848"/>
-    <text x="464" y="120" fill="#F5F5F5" font-size="13" font-weight="600">Warehouse validation</text>
+    <text x="464" y="120" fill="#F5F5F5" font-size="12.5" font-weight="600">Warehouse validation</text>
     <rect x="464" y="133" width="10" height="10" rx="2" fill="none" stroke="#F5F5F5" stroke-width="1.2"/>
     <text x="482" y="142" fill="#C8C8C8" font-size="13">Reconciled 119,352 sales lines</text>
     <rect x="464" y="156" width="10" height="10" rx="2" fill="none" stroke="#F5F5F5" stroke-width="1.2"/>

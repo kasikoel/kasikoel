@@ -3,35 +3,36 @@
   <desc id="d">Co-founded waste collection platform prototype covering household, collector, and administrator workflows, GPS maps, QR-coded bins, and language settings.</desc>
   <rect x="0.5" y="0.5" width="879" height="235" rx="4" fill="#1C1C1C" stroke="#484848"/>
     <rect x="40" y="28" width="400" height="180" rx="4" fill="#262626" stroke="#484848"/>
-    <text x="64" y="54" fill="#C8C8C8" font-size="12" font-weight="600">Prototype · SimplifiedWaste</text>
+    <text x="64" y="54" fill="#9A9A9A" font-size="11.5" font-weight="600" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">PROTOTYPE · SIMPLIFIEDWASTE</text>
     <rect x="64" y="66" width="352" height="58" rx="4" fill="#1C1C1C" stroke="#484848"/>
     <g transform="translate(78 82) scale(0.24)">
-    <rect width="100" height="100" rx="12" fill="#1C1C1C"/>
+    <rect width="100" height="100" rx="14" fill="#1C1C1C"/>
     <g fill="#5AC1C2">
-      <rect x="10" y="10" width="16" height="32"/>
-      <rect x="74" y="10" width="16" height="32"/>
-      <rect x="10" y="42" width="80" height="16"/>
-      <rect x="10" y="74" width="16" height="16"/>
-      <rect x="74" y="74" width="16" height="16"/>
+      <rect x="12" y="12" width="15" height="30"/>
+      <rect x="73" y="12" width="15" height="30"/>
+      <rect x="12" y="42" width="76" height="16"/>
+      <rect x="12" y="72" width="15" height="16"/>
+      <rect x="73" y="72" width="15" height="16"/>
     </g>
   </g>
     <text x="114" y="88" fill="#F5F5F5" font-size="13" font-weight="600">Collection workflows</text>
     <text x="114" y="108" fill="#C8C8C8" font-size="12">Scheduling, map, and GPS workflows.</text>
     <rect x="64" y="134" width="352" height="58" rx="4" fill="#1C1C1C" stroke="#484848"/>
     <g transform="translate(78 150) scale(0.24)">
-    <rect width="100" height="100" rx="12" fill="#1C1C1C"/>
+    <rect width="100" height="100" rx="14" fill="#1C1C1C"/>
     <g fill="#5AC1C2">
-      <rect x="10" y="10" width="16" height="32"/>
-      <rect x="74" y="10" width="16" height="32"/>
-      <rect x="10" y="42" width="80" height="16"/>
-      <rect x="10" y="74" width="16" height="16"/>
-      <rect x="74" y="74" width="16" height="16"/>
+      <rect x="12" y="12" width="15" height="30"/>
+      <rect x="73" y="12" width="15" height="30"/>
+      <rect x="12" y="42" width="76" height="16"/>
+      <rect x="12" y="72" width="15" height="16"/>
+      <rect x="73" y="72" width="15" height="16"/>
     </g>
   </g>
     <text x="114" y="156" fill="#F5F5F5" font-size="13" font-weight="600">Bin identification and language</text>
     <text x="114" y="176" fill="#C8C8C8" font-size="12">QR-coded bins and language settings.</text>
-    <text x="484" y="96" fill="#F5F5F5" font-size="28" font-weight="700" letter-spacing="-0.6">Coordinate waste</text>
-    <text x="484" y="130" fill="#F5F5F5" font-size="28" font-weight="700" letter-spacing="-0.6">collection</text>
-    <text x="484" y="164" fill="#C8C8C8" font-size="14">I co-founded SimplifiedWaste, a waste collection</text>
-    <text x="484" y="185" fill="#C8C8C8" font-size="14">platform for households, collectors, and admins.</text>
+    <text x="484" y="68" fill="#9A9A9A" font-size="10.5" font-weight="600" letter-spacing="1.2" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">PRODUCT ENGINEERING</text>
+    <text x="484" y="102" fill="#F5F5F5" font-size="28" font-weight="700" letter-spacing="-0.6">Coordinate waste</text>
+    <text x="484" y="134" fill="#F5F5F5" font-size="28" font-weight="700" letter-spacing="-0.6">collection</text>
+    <text x="484" y="168" fill="#C8C8C8" font-size="14">I co-founded SimplifiedWaste, a waste collection</text>
+    <text x="484" y="189" fill="#C8C8C8" font-size="14">platform for households, collectors, and admins.</text>
 </svg>
