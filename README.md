@@ -123,7 +123,7 @@
       <p><strong>Eliada Mwamba</strong> · <code>kasikoel</code><br>
       My work brings together analytics engineering, data engineering, software development, and cybersecurity.</p>
       <p><strong>Nova Southeastern University</strong><br>
-      M.S. in Data Analytics and Artificial Intelligence, expected May 2027. Graduate GPA 4.00/4.00.</p>
+      M.S. in Data Analytics and Artificial Intelligence. Graduate GPA 4.00/4.00.</p>
       <p><strong>University of Central Arkansas</strong><br>
       B.S. in Computer Science and B.S. in Cybersecurity, with a concentration in Cyberphysical Security. Degrees earned in December 2025.</p>
     </td>
